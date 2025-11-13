@@ -43,7 +43,7 @@ func Init() {
 	http.HandleFunc("/api/task/done", auth(TaskDoneHandler))
 }
 
-var jwtKey = []byte("your_secret_key") // Замените на свой секретный ключ
+var jwtKey = []byte("a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6")
 
 type Credentials struct {
 	Password string `json:"password"`

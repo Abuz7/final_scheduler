@@ -34,7 +34,7 @@ func handleGetTask(w http.ResponseWriter, r *http.Request) {
 	}
 
 	// Получаем задачу по идентификатору
-	task, err := db.GetTaskByID(id) // Предполагается, что эта функция возвращает *db.Task
+	task, err := db.GetTaskByID(id)
 	if err != nil {
 		writeJson(w, map[string]string{"error": "Задача не найдена"})
 		return
@@ -199,7 +199,7 @@ func checkDate(task *db.Task) error {
 
 	// Убедимся, что дата задачи (t) не меньше текущей
 	if t.Before(now) {
-		task.Date = now.Format(dateFormat) // Если будущая дата не установлена, устанавливаем на сегодня
+		task.Date = now.Format(dateFormat)
 	}
 
 	return nil
