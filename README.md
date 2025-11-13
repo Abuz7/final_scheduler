@@ -15,3 +15,5 @@
 
 5)Пароль 12345 .env
 http://localhost:7540/login.html
+
+6) Образ запулил в DockerHub abuz7/scheduler
